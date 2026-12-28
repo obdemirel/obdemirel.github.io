@@ -2,10 +2,10 @@
 layout: page
 title: projects
 permalink: /projects/
-description: A growing collection of your cool projects.
+description: Foundation models, deep learning reconstruction, and fast imaging methods for MRI.
 nav: true
 nav_order: 3
-display_categories: [work, fun]
+display_categories: [cardiac AI, image reconstruction, earlier work]
 horizontal: false
 ---
 

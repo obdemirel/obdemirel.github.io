@@ -1,11 +1,25 @@
-github_users:
-  - obdemirel
-
-
-repo_description_lines_max: 2
-
 github_repos:
-  - obdemirel/MRI_Recon_Lecture
-  - obdemirel/SMS_COOKIE
-  - obdemirel/SIIM
-  - obdemirel/ROCK_SPIRiT
+  - name: obdemirel/20fold_fMRI
+    title: 20-fold fMRI
+    description: Self-supervised deep learning reconstruction for 20-fold accelerated 7T fMRI.
+    language: Python
+  - name: obdemirel/SIIM
+    title: SIIM
+    description: Signal intensity informed encoding operator for deep learning reconstruction of perfusion MRI.
+    language: MATLAB
+  - name: obdemirel/SMS_COOKIE
+    title: SMS-COOKIE
+    description: Simultaneous multi-slice reconstruction for myocardial T1 mapping.
+    language: MATLAB
+  - name: obdemirel/ROCK_SPIRiT
+    title: ROCK-SPIRiT
+    description: Simultaneous multi-slice reconstruction for cardiac cine MRI.
+    language: MATLAB
+  - name: obdemirel/MRI_Recon_basics
+    title: MRI reconstruction basics
+    description: Tutorial covering CG-SENSE, GRAPPA, compressed sensing and deep learning enhancement.
+    language: MATLAB
+  - name: obdemirel/MRI_Recon_Lecture
+    title: MRI reconstruction lecture
+    description: Lecture code for MRI reconstruction.
+    language: MATLAB

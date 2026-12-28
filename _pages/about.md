@@ -13,13 +13,15 @@ profile:
     <p>Rochester, MN 55902</p>
 
 news: true
-selected_papers: false
+selected_papers: true
 social: true
 ---
 
 I am an MRI Clinical Scientist at Philips Healthcare, based in Rochester, Minnesota, where I work closely with Mayo Clinic to develop and translate advanced imaging technologies into clinical practice. I also serve as an Adjunct Assistant Professor of Radiology at Mayo Clinic.
 
 My work sits at the intersection of medical imaging, machine learning, and clinical translation. I am particularly interested in developing robust and efficient methods for accelerated MRI, image reconstruction, and cardiovascular imaging, with a focus on bringing cutting-edge computational techniques into real-world clinical workflows.
+
+My current focus is **[ORION-CMR](/projects/orion-cmr/)**, a foundation model for cardiac MRI that runs directly on the scanner. Pretrained on 12.9 million images from 9,258 studies, it goes from raw image series to a draft clinical report in about 90 seconds. The [preprint](https://arxiv.org/abs/2609.23950) is on arXiv, and you can find my other work under [projects](/projects/).
 
 Prior to this, I completed my postdoctoral training at Harvard Medical School and Beth Israel Deaconess Medical Center under the supervision of Prof. [Reza Nezafat](https://connects.catalyst.harvard.edu/Profiles/display/Person/16607), where I worked on advanced reconstruction methods and AI-driven imaging approaches.
 
