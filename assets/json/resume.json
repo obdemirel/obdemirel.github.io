@@ -3,7 +3,11 @@
     "name": "Omer Burak Demirel",
     "label": "Ph.D.",
     "image": "",
-    "email": "obdemirel@gmail.com",
+    "email": "burak.demirel@philips.com",
+    "emails": [
+      "burak.demirel@philips.com",
+      "demirel.omer@mayo.edu"
+    ],
     "url": "https://obdemirel.github.io/",
     "summary": "MRI Clinical Scientist at Philips Healthcare supporting Mayo Clinic and Adjunct Assistant Professor of Radiology at Mayo Clinic, with expertise in cardiac MRI foundation models, deep learning reconstruction, and translation of advanced imaging methods into clinical practice.",
     "location": {
@@ -26,7 +30,7 @@
       "name": "Mayo Clinic",
       "position": "Adjunct Assistant Professor of Radiology",
       "url": "https://www.mayoclinic.org/",
-      "startDate": "2025-12",
+      "startDate": "2026-09",
       "endDate": "",
       "summary": "Department of Radiology, Rochester, MN",
       "highlights": []
@@ -114,7 +118,7 @@
   "publications": [
     {
       "name": "ORION-CMR: On-scanner Reporting with Integrated Foundation Model for End-to-End Cardiac MRI Analysis and Interpretation",
-      "publisher": "arXiv preprint",
+      "publisher": "MICCAI STACOM 2026, Springer LNCS 17267",
       "releaseDate": "2026-09",
       "url": "https://arxiv.org/abs/2609.23950",
       "summary": ""
@@ -162,9 +166,21 @@
       "summary": "Awarded for most impactful paper: 'Late gadolinium enhancement cardiovascular magnetic resonance with generative artificial intelligence.'"
     },
     {
+      "title": "Gold Star Reviewer",
+      "date": "2024",
+      "awarder": "Journal of Cardiovascular Magnetic Resonance",
+      "summary": ""
+    },
+    {
       "title": "ISMRM Magna Cum Laude Abstract Award",
       "date": "2024",
       "awarder": "International Society for Magnetic Resonance in Medicine",
+      "summary": ""
+    },
+    {
+      "title": "Best Poster Award",
+      "date": "2023",
+      "awarder": "ISMRM Workshop on Data Sampling and Image Reconstruction",
       "summary": ""
     },
     {

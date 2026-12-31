@@ -98,6 +98,6 @@ layout: default
 
   <section class="cv-section">
     <h2>Contact</h2>
-    <p><a href="mailto:{{ cv.basics.email }}">{{ cv.basics.email }}</a><br><a href="tel:{{ cv.basics.phone }}">{{ cv.basics.phone }}</a></p>
+    <p>{% for email in cv.basics.emails %}<a href="mailto:{{ email }}">{{ email }}</a>{% unless forloop.last %}<br>{% endunless %}{% endfor %}</p>
   </section>
 </div>

@@ -17,7 +17,7 @@ It is a [Jekyll](https://jekyllrb.com) site built on the [al-folio](https://gith
 | Project categories and their order | `display_categories` in `_pages/projects.md` |
 | Repositories on the Code page | `_data/repositories.yml` |
 | CV page | `assets/json/resume.json` |
-| CV download | `assets/pdf/Omer_Burak_Demirel_Resume.pdf` |
+| CV download | `_cv/resume.tex`, built to `assets/pdf/Omer_Burak_Demirel_Resume.pdf` |
 | Menu | `nav` and `nav_order` at the top of each file in `_pages/` |
 | Colors, type and spacing | `_sass/_minimal.scss` |
 | Email and profile links | `_config.yml` |
@@ -108,9 +108,13 @@ The homepage shows the latest five (`announcements: limit` in `_config.yml`). Th
 
 ### Update the CV
 
-Edit `assets/json/resume.json`. Dates are `YYYY` or `YYYY-MM`. Leave `endDate` empty for a current position. The PDF is a separate file and has to be replaced by hand.
+Edit `assets/json/resume.json`. Dates are `YYYY` or `YYYY-MM`. Leave `endDate` empty for a current position. The PDF is separate. Edit `_cv/resume.tex`, then build it with LaTeX:
 
-When a role changes, update all three: `_pages/about.md` (roles and bio), `resume.json` and the PDF.
+```bash
+pdflatex -output-directory /tmp _cv/resume.tex && cp /tmp/resume.pdf assets/pdf/Omer_Burak_Demirel_Resume.pdf
+```
+
+When a role changes, update all three: `_pages/about.md` (roles and bio), `resume.json` and `_cv/resume.tex`.
 
 ### Add a repository
 
@@ -129,6 +133,8 @@ Choices Burak made, which should not be undone without asking:
 
 - The homepage has no tagline and no ORION-CMR section.
 - The homepage order is About, News, Selected publications.
+- Contact is by the Philips and Mayo email addresses only. No phone number or personal email anywhere, including the PDF.
+- No patents on the website or in the PDF.
 - The 2024 *Radiology* entry (`morales2024present`) was removed from the publications.
 
 ## Preview

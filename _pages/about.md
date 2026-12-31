@@ -22,4 +22,6 @@ I received my Ph.D. in Electrical and Computer Engineering from the University o
 
 I also hold a master's degree in Electrical Engineering from Bilkent University (2017), where I worked with Prof. [Emine Ülkü Sarıtaş](https://kilyos.ee.bilkent.edu.tr/~saritas/) on Magnetic Particle Imaging (MPI) and magnetostimulation safety limits, and a bachelor's degree in Electrical Engineering from Bilkent University (2015).
 
+[burak.demirel@philips.com](mailto:burak.demirel@philips.com)<br>
+[demirel.omer@mayo.edu](mailto:demirel.omer@mayo.edu)<br>
 202 4th St SW, Rochester, MN 55902

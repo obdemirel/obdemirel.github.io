@@ -1,0 +1,96 @@
+% Source of assets/pdf/Omer_Burak_Demirel_Resume.pdf. See AGENTS.md for how to build it.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[left=0.68in,right=0.68in,top=0.5in,bottom=0.75in,footskip=0.35in]{geometry}
+\usepackage{microtype,enumitem,titlesec,xcolor,fontawesome5}
+\usepackage[colorlinks,allcolors=blue,pdftitle={Omer Burak Demirel, Ph.D. - Resume},pdfauthor={Omer Burak Demirel}]{hyperref}
+\setlength{\parindent}{0pt}
+\titleformat{\section}{\large\bfseries}{}{0pt}{\MakeUppercase}
+\titlespacing*{\section}{0pt}{5pt}{2pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=0pt,parsep=0pt,topsep=1pt,partopsep=0pt}
+\newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
+\newcommand{\me}{\textbf{O. B. Demirel}}
+
+\begin{document}
+\begin{center}
+  {\Large\bfseries OMER BURAK DEMIREL, Ph.D.}\\[2pt]
+  202 4th St SW, Rochester, MN 55902\\[1pt]
+  \href{mailto:burak.demirel@philips.com}{burak.demirel@philips.com}\quad
+  \href{mailto:demirel.omer@mayo.edu}{demirel.omer@mayo.edu}\\[3pt]
+  {\large\href{https://github.com/obdemirel}{\faGithub}\qquad
+  \href{https://scholar.google.com/citations?user=AWj9U50AAAAJ}{\faGraduationCap}\qquad
+  \href{https://www.linkedin.com/in/omerburakdemirel/}{\faLinkedin}}
+\end{center}
+\vspace{-9pt}\hrule
+
+\section{Summary}
+MRI Clinical Scientist at Philips Healthcare and Adjunct Assistant Professor of Radiology at Mayo Clinic, with expertise in magnetic resonance imaging, computer vision, and deep learning for image reconstruction, image enhancement, and quantitative analysis. Experienced in developing and translating advanced imaging algorithms from research into clinical practice, including inline reconstruction, quantitative imaging, scanner workflow optimization, and cardiac and interventional MRI applications.
+
+\section{Professional Experience}
+\entry{MRI Clinical Scientist}{Nov 2024 -- Present}
+Philips Healthcare, Rochester, MN, USA
+\begin{itemize}
+  \item Support clinical research and product development in cardiac and interventional MRI.
+  \item Collaborate with Mayo Clinic and Philips R\&D teams to develop advanced algorithms for image reconstruction and post-processing, and to optimize MRI scanner workflows and imaging sequences.
+\end{itemize}
+\entry{Adjunct Assistant Professor, Department of Radiology}{Sep 2026 -- Present}
+Mayo Clinic, Rochester, MN, USA
+\begin{itemize}
+  \item Conduct collaborative research in cardiac MRI, artificial intelligence, quantitative imaging, image reconstruction, and advanced MRI methods.
+\end{itemize}
+\entry{Postdoctoral Research Fellow}{Aug 2023 -- Oct 2024}
+Beth Israel Deaconess Medical Center, Harvard University, Boston, MA, USA
+\begin{itemize}
+  \item Developed deep learning algorithms for accelerated cine and 3D late gadolinium enhancement cardiac MRI.
+  \item Deployed inline reconstruction algorithms currently used in clinical imaging.
+\end{itemize}
+\entry{Research Assistant}{2017 -- 2023}
+Center for Magnetic Resonance Research, University of Minnesota, Minneapolis, MN
+\begin{itemize}
+  \item Designed self-supervised deep learning methods for high-resolution cardiac MRI and fMRI.
+  \item Contributed to the Human Connectome Project through novel reconstruction pipelines.
+\end{itemize}
+\entry{Research Assistant}{2012 -- 2017}
+National Magnetic Resonance Research Center, Bilkent University, Turkey
+\begin{itemize}
+  \item Built a custom magnetic particle imaging scanner and performed nerve stimulation safety studies.
+\end{itemize}
+
+\section{Education}
+\textbf{University of Minnesota}, Minneapolis, MN, USA\hfill 2017 -- 2023\\
+Ph.D. in Electrical and Computer Engineering\quad (Advisor: Prof. Mehmet Akçakaya)\\
+\textit{Physics-Driven Deep Learning Techniques for High-Resolution MRI}\\
+\textbf{Bilkent University}, Ankara, Turkey\hfill 2010 -- 2017\\
+M.Sc. and B.Sc. in Electrical and Electronics Engineering
+
+\section{Selected Publications}
+{\small
+\begin{itemize}
+  \item \me, K. K. Horst, A. Perazzolo, E. Bruno, K. Kaya, R. Ouyang, E. Ahmed, J. Smink, S. L. Waddle, T. C. Chao, D. Wang, S. G. Langer, T. L. Kline, P. Korfiatis, J. Browne, I. Isgum, T. Leiner, ``ORION-CMR: On-scanner Reporting with Integrated Foundation Model for End-to-End Cardiac MRI Analysis and Interpretation,'' in \textit{MICCAI STACOM 2026}, Springer Nature Switzerland, LNCS 17267, 2026.
+  \item \me, F. Ghanbari, C. W. Hoeger, C. W. Tsao, A. Carty, L. H. Ngo, P. Pierce, S. Johnson, K. Arcand, J. Street, J. Rodriguez, T. E. Wallace, K. Chow, W. J. Manning, R. Nezafat, ``Late Gadolinium Enhancement Cardiovascular Magnetic Resonance with Generative Artificial Intelligence,'' \textit{Journal of Cardiovascular Magnetic Resonance}, 27(1):101127, 2025. doi: 10.1016/j.jocmr.2024.101127. \textbf{19th Gerald M. Pohost Award -- Most Impactful Paper, JCMR, 2025.}
+  \item \me, F. Ghanbari, M. A. Morales, P. Pierce, S. Johnson, J. Rodriguez, J. A. Street, R. Nezafat, ``Accelerated Cardiac Cine with Spatio-Coil Regularized Deep Learning Reconstruction,'' \textit{Magnetic Resonance in Medicine}, 93(3):1132--1148, 2025. doi: 10.1002/mrm.30337.
+  \item \me, B. Yaman, C. Shenoy, S. Moeller, S. Weingärtner, M. Akçakaya, ``Signal Intensity Informed Multi-Coil Encoding Operator for Physics-Guided Deep Learning Reconstruction of Highly Accelerated Myocardial Perfusion CMR,'' \textit{Magnetic Resonance in Medicine}, 2022:1--14.
+  \item \me, S. Weingärtner, S. Moeller, M. Akçakaya, ``Improved Simultaneous Multislice Cardiac MRI Using Readout-Concatenated k-Space SPIRiT,'' \textit{Magnetic Resonance in Medicine}, 85 (2021):3036--3048.
+  \item \me, T. Kilic, T. Cukur, E. U. Saritas, ``Anatomical Measurements Correlate with Individual Magnetostimulation Thresholds for kHz-range Homogeneous Magnetic Fields,'' \textit{Medical Physics}, 47(4) (2020):1836--1844.
+\end{itemize}}
+
+\section{Honors \& Awards}
+{\small
+\begin{itemize}
+  \item Best Poster Award, IACSM Philips Conference (PRIME Framework), Mar 2026
+  \item JCMR -- 19th Gerald M. Pohost Award, Most Impactful Paper, 2025
+  \item Journal of Cardiovascular Magnetic Resonance (JCMR) -- Gold Star Reviewer, 2024
+  \item ISMRM Magna Cum Laude Abstract, 2024
+  \item Best Poster Award, ISMRM Workshop on Data Sampling \& Image Reconstruction, 2023
+  \item American Heart Association Predoctoral Fellowship (0.12\% rank), 2020--2021
+  \item ISMRM Summa Cum Laude Abstracts, 2020 and 2021
+  \item NSF Travel Award, 27th EUSIPCO, 2019
+  \item Gary H. Glover and Bruce J. Bergman Graduate Fellowships, University of Minnesota
+  \item High Honor Student, Bilkent University; Merit Scholarship 100\%
+\end{itemize}}
+
+\section{Technical Skills}
+{\small Python, PyTorch, MATLAB, \LaTeX, C++, Java, VHDL, Adobe Illustrator, Deep learning, MRI reconstruction, quantitative imaging, image enhancement, computer vision.}
+\end{document}
