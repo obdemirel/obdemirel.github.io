@@ -1,0 +1,5 @@
+{%- assign from = include.start -%}
+{%- if from contains '-' and from.size == 7 -%}{%- assign from = from | append: '-01' | date: '%b %Y' -%}{%- endif -%}
+{%- assign to = include.end -%}
+{%- if to contains '-' and to.size == 7 -%}{%- assign to = to | append: '-01' | date: '%b %Y' -%}{%- endif -%}
+{{ from }}{% if include.range %} – {{ to | default: 'present' }}{% endif %}

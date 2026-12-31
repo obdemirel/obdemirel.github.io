@@ -2,7 +2,7 @@
 layout: page
 title: "Generative AI for LGE"
 description: Sharper scar imaging in less scan time, reconstructed inline on the scanner
-img: 
+sketch: generative-ai-lge
 importance: 2
 category: cardiac AI
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: "Accelerated cardiac cine"
 description: Deep learning reconstruction for 8-fold accelerated cine MRI
-img: 
+sketch: accelerated-cine
 importance: 1
 category: image reconstruction
 ---

@@ -1,117 +1,103 @@
 ---
 layout: default
 ---
-{% unless site.data.resume %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            ><i class="fa-solid fa-file-pdf"></i
-          ></a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
+{% assign cv = site.data.resume %}
+<div class="post">
+  <header class="post-header">
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-description">{{ cv.basics.summary }}</p>
+    {% if page.cv_pdf %}
+      <p class="mt-3 mb-0"><a href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url }}">Download as PDF</a></p>
+    {% endif %}
+  </header>
 
-    <article>
-      <div class="cv">
-        {% for entry in site.data.cv %}
-          <a class="anchor" id="{{ entry.title }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ entry.title }}</h3>
-            <div>
-              {% if entry.type == 'list' %}
-                {% include cv/list.liquid %}
-              {% elsif entry.type == 'map' %}
-                {% include cv/map.liquid %}
-              {% elsif entry.type == 'nested_list' %}
-                {% include cv/nested_list.liquid %}
-              {% elsif entry.type == 'time_table' %}
-                {% include cv/time_table.liquid %}
-              {% elsif entry.type == 'list_groups' %}
-                {% include cv/list_groups.liquid %}
-              {% else %}
-                {{ entry.contents }}
-              {% endif %}
-            </div>
+  <section class="cv-section">
+    <h2>Experience</h2>
+    <ul class="rows">
+      {% assign work = cv.work | sort: 'startDate' | reverse %}
+      {% for w in work %}
+        <li>
+          <div class="when">{% include cv_dates.liquid start=w.startDate end=w.endDate range=true %}</div>
+          <div>
+            <h3>{{ w.position }}</h3>
+            <p>{{ w.name }}</p>
+            <p class="sub">{{ w.summary }}</p>
+            {% if w.highlights.size > 0 %}
+              <ul>
+                {% for h in w.highlights %}<li>{{ h }}</li>{% endfor %}
+              </ul>
+            {% endif %}
           </div>
-        {% endfor %}
-      </div>
-    </article>
-  </div>
-{% else %}
-  <div class="post">
-    <header class="post-header">
-      <h1 class="post-title">
-        {{ page.title }}
-        {% if page.cv_pdf %}
-          <a
-            href="{{ page.cv_pdf | prepend: 'assets/pdf/' | relative_url}}"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="float-right"
-            ><i class="fa-solid fa-file-pdf"></i
-          ></a>
-        {% endif %}
-      </h1>
-      {% if page.description %}
-        <p class="post-description">{{ page.description }}</p>
-      {% endif %}
-    </header>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
 
-    <article>
-      <div class="cv">
-        {% for data in site.data.resume %}
-          {% if site.jsonresume and site.jsonresume.size > 0 %}
-            {% unless site.jsonresume contains data[0] %}
-              {% continue %}
-            {% endunless %}
-          {% endif %}
-          {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
-          <a class="anchor" id="{{ data[0] }}"></a>
-          <div class="card mt-3 p-3">
-            <h3 class="card-title font-weight-medium">{{ data[0] | capitalize }}</h3>
-            <div>
-              {% case data[0] %}
-                {% when 'basics' %}
-                  {% include resume/basics.liquid %}
-                {% when 'education' %}
-                  {% include resume/education.liquid %}
-                {% when 'work' %}
-                  {% include resume/work.liquid %}
-                {% when 'volunteer' %}
-                  {% include resume/volunteer.liquid %}
-                {% when 'projects' %}
-                  {% include resume/projects.liquid %}
-                {% when 'awards' %}
-                  {% include resume/awards.liquid %}
-                {% when 'skills' %}
-                  {% include resume/skills.liquid %}
-                {% when 'publications' %}
-                  {% include resume/publications.liquid %}
-                {% when 'languages' %}
-                  {% include resume/languages.liquid %}
-                {% when 'interests' %}
-                  {% include resume/interests.liquid %}
-                {% when 'certificates' %}
-                  {% include resume/certificates.liquid %}
-                {% when 'references' %}
-                  {% include resume/references.liquid %}
-                {% else %}
-
-              {% endcase %}
-            </div>
+  <section class="cv-section">
+    <h2>Education</h2>
+    <ul class="rows">
+      {% for e in cv.education %}
+        <li>
+          <div class="when">{% include cv_dates.liquid start=e.startDate end=e.endDate range=true %}</div>
+          <div>
+            <h3>{{ e.studyType }}, {{ e.area }}</h3>
+            <p>{{ e.institution }}</p>
           </div>
-        {% endfor %}
-      </div>
-    </article>
-  </div>
-{% endunless %}
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="cv-section">
+    <h2>Selected publications</h2>
+    <ul class="rows">
+      {% assign pubs = cv.publications | sort: 'releaseDate' | reverse %}
+      {% for p in pubs %}
+        <li>
+          <div class="when">{% include cv_dates.liquid start=p.releaseDate %}</div>
+          <div>
+            <h3><a href="{{ p.url }}">{{ p.name }}</a></h3>
+            <p class="sub">{{ p.publisher }}</p>
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="cv-section">
+    <h2>Awards</h2>
+    <ul class="rows">
+      {% for a in cv.awards %}
+        <li>
+          <div class="when">{% include cv_dates.liquid start=a.date %}</div>
+          <div>
+            <h3>{{ a.title }}</h3>
+            <p>{{ a.awarder }}</p>
+            {% if a.summary != '' %}<p class="sub">{{ a.summary }}</p>{% endif %}
+          </div>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="cv-section">
+    <h2>Skills and languages</h2>
+    <ul class="rows">
+      {% for s in cv.skills %}
+        <li>
+          <div class="when">{{ s.name }}</div>
+          <p>{% if s.keywords %}{{ s.keywords | join: ', ' }}{% else %}{{ s.level }}{% endif %}</p>
+        </li>
+      {% endfor %}
+      <li>
+        <div class="when">Languages</div>
+        <p>{% for l in cv.languages %}{{ l.language }} ({{ l.fluency | downcase }}){% unless forloop.last %}, {% endunless %}{% endfor %}</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="cv-section">
+    <h2>Contact</h2>
+    <p><a href="mailto:{{ cv.basics.email }}">{{ cv.basics.email }}</a><br><a href="tel:{{ cv.basics.phone }}">{{ cv.basics.phone }}</a></p>
+  </section>
+</div>

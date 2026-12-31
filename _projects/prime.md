@@ -2,7 +2,7 @@
 layout: page
 title: "PRIME"
 description: A framework for running custom reconstruction algorithms inline on the MRI scanner
-img: 
+sketch: prime
 importance: 3
 category: cardiac AI
 ---

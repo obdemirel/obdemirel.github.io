@@ -1,0 +1,57 @@
+{% assign cites = site.data.citations %}
+{% assign first_year = cites.by_year.first.year %}
+{% assign last_year = cites.by_year.last.year %}
+{% capture total_papers %}{% bibliography_count %}{% endcapture %}
+{% comment %} Journals can date an issue a year ahead, so include next year when it has papers. {% endcomment %}
+{% assign last_paper_year = last_year %}
+{% assign next_year = last_year | plus: 1 %}
+{% capture next_q %}@*[year={{ next_year }}]{% endcapture %}
+{% capture next_n %}{% bibliography_count --query {{ next_q }} %}{% endcapture %}
+{% assign next_n = next_n | strip | plus: 0 %}
+{% if next_n > 0 %}{% assign last_paper_year = next_year %}{% endif %}
+
+{% assign max_papers = 1 %}
+{% assign max_cites = 1 %}
+{% assign paper_counts = '' | split: '' %}
+{% for y in (first_year..last_paper_year) %}
+  {% capture q %}@*[year={{ y }}]{% endcapture %}
+  {% capture n %}{% bibliography_count --query {{ q }} %}{% endcapture %}
+  {% assign n = n | strip | plus: 0 %}
+  {% assign paper_counts = paper_counts | push: n %}
+  {% if n > max_papers %}{% assign max_papers = n %}{% endif %}
+{% endfor %}
+{% for c in cites.by_year %}
+  {% if c.count > max_cites %}{% assign max_cites = c.count %}{% endif %}
+{% endfor %}
+
+<section class="pub-stats" aria-label="Publication statistics">
+  <h2>At a glance</h2>
+  <div class="charts">
+    <figure>
+      <figcaption>Papers per year</figcaption>
+      <ol class="columns" style="--max: {{ max_papers }}">
+        {% for y in (first_year..last_paper_year) %}
+          {% assign n = paper_counts[forloop.index0] %}
+          <li style="--v: {{ n }}">
+            <span class="value">{{ n }}</span><span class="bar"></span><span class="year"><span class="century">{{ y | divided_by: 100 }}</span>{{ y | modulo: 100 }}</span>
+          </li>
+        {% endfor %}
+      </ol>
+    </figure>
+    <figure>
+      <figcaption>Citations per year</figcaption>
+      <ol class="columns" style="--max: {{ max_cites }}">
+        {% for c in cites.by_year %}
+          <li style="--v: {{ c.count }}">
+            <span class="value">{{ c.count }}</span><span class="bar"></span><span class="year"><span class="century">{{ c.year | divided_by: 100 }}</span>{{ c.year | modulo: 100 }}</span>
+          </li>
+        {% endfor %}
+      </ol>
+    </figure>
+  </div>
+  <p class="source">
+    {{ total_papers | strip }} papers, {{ cites.total }} citations, h-index {{ cites.h_index }}. Citations are from
+    <a href="https://openalex.org">OpenAlex</a> on {{ cites.updated | date: '%B %-d, %Y' }}, counted only for the papers listed here.
+    <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}">Google Scholar</a> usually reports more.
+  </p>
+</section>

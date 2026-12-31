@@ -2,7 +2,7 @@
 layout: page
 title: "Simultaneous multi-slice cardiac MRI"
 description: ROCK-SPIRiT, SMS-COOKIE and SIIM for imaging several slices at once
-img: 
+sketch: simultaneous-multislice
 importance: 3
 category: image reconstruction
 ---

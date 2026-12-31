@@ -2,7 +2,7 @@
 layout: page
 title: "20-fold accelerated fMRI"
 description: Self-supervised, physics-driven deep learning for high-resolution functional MRI
-img: 
+sketch: accelerated-fmri
 importance: 2
 category: image reconstruction
 ---

@@ -2,7 +2,7 @@
 layout: page
 title: "Magnetic particle imaging"
 description: Safety limits and image reconstruction for an emerging imaging modality
-img: 
+sketch: magnetic-particle-imaging
 importance: 1
 category: earlier work
 ---

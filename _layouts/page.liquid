@@ -4,10 +4,15 @@ layout: default
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">{{ page.title }}</h1>
-    <p class="post-description">{{ page.description }}</p>
+    {% if page.description %}
+      <p class="post-description">{{ page.description }}</p>
+    {% endif %}
   </header>
 
-  <article>
+  <article{% if page.collection == 'projects' %} class="article-body"{% endif %}>
+    {% unless content contains 'class="pipeline"' %}
+      {% if page.sketch %}{% include sketches/{{ page.sketch }}.svg %}{% endif %}
+    {% endunless %}
     {{ content }}
   </article>
 

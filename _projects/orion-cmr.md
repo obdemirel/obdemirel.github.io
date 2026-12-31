@@ -2,7 +2,7 @@
 layout: page
 title: "ORION-CMR"
 description: An on-scanner foundation model that takes a cardiac MRI exam from images to a draft report in about 90 seconds
-img: assets/img/orion_cmr_pipeline.svg
+sketch: orion-cmr
 importance: 1
 category: cardiac AI
 ---
@@ -11,7 +11,7 @@ category: cardiac AI
 
 [Read the preprint on arXiv](https://arxiv.org/abs/2609.23950)
 
-{% include figure.liquid loading="eager" path="assets/img/orion_cmr_pipeline.svg" alt="ORION-CMR pipeline: MRI series pass through a shared encoder to four analysis tasks, then a structured representation, then a local language model that writes the report" class="img-fluid rounded" %}
+{% include orion_pipeline.liquid %}
 
 ## Why it matters
 
