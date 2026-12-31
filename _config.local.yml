@@ -1,0 +1,4 @@
+# Extra settings for previewing on a computer without ImageMagick.
+# Usage: bundle exec jekyll serve --config _config.yml,_config.local.yml
+imagemagick:
+  enabled: false

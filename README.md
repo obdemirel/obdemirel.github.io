@@ -1,3 +1,13 @@
+# Burak Demirel's website
+
+Source for <https://obdemirel.github.io>.
+
+**To add papers, projects or news, or to change the design, read [AGENTS.md](AGENTS.md).** It covers where everything lives, how to preview and how to publish. AI assistants should start there too.
+
+The rest of this file is the original README of the al-folio theme.
+
+---
+
 # al-folio
 
 <div align="center">
