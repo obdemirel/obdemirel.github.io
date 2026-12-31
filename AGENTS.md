@@ -75,7 +75,7 @@ This rewrites `_data/citations.json` using OpenAlex. It counts only the DOIs in 
    Text in Markdown.
    ```
 
-   `category` must exactly match one of the `display_categories` in `_pages/projects.md`, or the project will not be listed. Lower `importance` comes first.
+   `category` must exactly match one of the `display_categories` in `_pages/projects.md`, or the project will not be listed. Lower `importance` comes first. An optional `award: ...` line shows the award on the project card and at the top of the project page.
 
 2. Draw `_includes/sketches/my-project.svg`. If `sketch` is set and the file is missing, the build fails. Leave out the `sketch` line to have no drawing.
 
@@ -133,6 +133,8 @@ Choices Burak made, which should not be undone without asking:
 
 - The homepage has no tagline and no ORION-CMR section.
 - The homepage order is About, News, Selected publications.
+- Text runs the full width of the page. Do not add narrow `max-width` limits to paragraphs.
+- The publication charts sit at the top of the page, above the list.
 - Contact is by the Philips and Mayo email addresses only. No phone number or personal email anywhere, including the PDF.
 - No patents on the website or in the PDF.
 - The 2024 *Radiology* entry (`morales2024present`) was removed from the publications.

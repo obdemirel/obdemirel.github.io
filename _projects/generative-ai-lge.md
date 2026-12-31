@@ -5,6 +5,7 @@ description: Sharper scar imaging in less scan time, reconstructed inline on the
 sketch: generative-ai-lge
 importance: 2
 category: cardiac AI
+award: 19th Gerald M. Pohost Award, Journal of Cardiovascular Magnetic Resonance
 ---
 
 Late gadolinium enhancement (LGE) imaging shows scar and fibrosis in the heart, but its limited signal-to-noise ratio makes it hard to accelerate. We acquire images at low resolution in the phase-encode direction and use a generative adversarial network to restore sharpness.

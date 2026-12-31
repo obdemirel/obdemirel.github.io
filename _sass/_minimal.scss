@@ -274,7 +274,6 @@ table.table a {
 }
 
 .prose {
-  max-width: 68ch;
 
   p {
     margin-bottom: 1.1rem;
@@ -411,7 +410,6 @@ table.table a {
   }
 
   .post-description {
-    max-width: 60ch;
     margin: 0.9rem 0 0;
     font-size: 1.15rem;
     color: var(--muted);
@@ -419,7 +417,6 @@ table.table a {
 }
 
 .article-body {
-  max-width: 46rem;
 
   > h2 {
     margin: 3rem 0 0.9rem;
@@ -632,7 +629,7 @@ table.table a {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 2.5rem 1.75rem;
   margin: 0;
   padding: 0;
@@ -658,15 +655,22 @@ table.table a {
   }
 }
 
+/* Awards on project cards and project pages */
+
+.project-award {
+  color: var(--accent);
+  font-weight: 500;
+}
+
+.project-grid .project-award {
+  margin-top: 0.3rem;
+  color: var(--accent);
+}
+
 /* Publication charts */
 
 .pub-stats {
-  clear: both;
-  margin-top: 5rem;
-
-  h2 {
-    margin-bottom: 2rem;
-  }
+  margin: 1rem 0 3.5rem;
 
   .charts {
     display: grid;
@@ -684,7 +688,6 @@ table.table a {
   }
 
   .source {
-    max-width: 68ch;
     margin: 2rem 0 0;
     font-size: 0.9rem;
     color: var(--muted);

@@ -20,6 +20,7 @@ display_categories: [cardiac AI, image reconstruction, earlier work]
           <h3>{{ project.title }}</h3>
         </a>
         <p>{{ project.description }}</p>
+        {% if project.award %}<p class="project-award">{{ project.award }}</p>{% endif %}
       </li>
     {% endfor %}
   </ul>
