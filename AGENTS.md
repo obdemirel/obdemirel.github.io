@@ -104,7 +104,7 @@ related_posts: false
 One sentence with a [link](https://example.com).
 ```
 
-The homepage shows the latest five (`announcements: limit` in `_config.yml`). The rest are at `/news/`. An item dated in the future stays hidden until the site is built on or after that date.
+The homepage shows the latest four (`announcements: limit` in `_config.yml`). The rest are at `/news/`. Add `homepage: false` to an item to show it only at `/news/`. An item dated in the future stays hidden until the site is built on or after that date.
 
 ### Update the CV
 
@@ -133,6 +133,7 @@ Choices Burak made, which should not be undone without asking:
 
 - The homepage has no tagline and no ORION-CMR section.
 - The homepage order is About, News, Selected publications.
+- The PEREGRINE news item is not shown on the homepage.
 - Text runs the full width of the page. Do not add narrow `max-width` limits to paragraphs.
 - The publication charts sit at the top of the page, above the list.
 - Contact is by the Philips and Mayo email addresses only. No phone number or personal email anywhere, including the PDF.
