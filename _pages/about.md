@@ -6,7 +6,7 @@ roles:
   - MRI Clinical Scientist, Philips Healthcare
   - Adjunct Assistant Professor of Radiology, Mayo Clinic
 photo:
-  src: /assets/img/burak_demirel.jpg
+  src: /assets/img/burak_demirel_portrait.jpg
   width: 1200
   height: 1082
   alt: Burak Demirel in a dark suit, smiling, seated in the bore of a large magnet
